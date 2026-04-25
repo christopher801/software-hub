@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Software Hub</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="public/favicon.svg">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="description" content="Téléchargez vos logiciels. Simples, rapides, sécurisés.">
+    <link rel="apple-touch-icon" href="public/icons/icon-192x192.png">
+    <!-- Font Awesome (pour quelques icones simples) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="app">
+        <!-- En-tête Propre -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-cube"></i>
+                <span>Software<span class="highlight">Hub</span></span>
+            </div>
+            <div class="header-actions">
+                <button id="installBtn" class="btn-install hidden">
+                    <i class="fas fa-download"></i> Installer
+                </button>
+                <button id="searchToggleBtn" class="icon-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Barre de recherche (simple) -->
+        <div class="search-container hidden" id="searchContainer">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Rechercher un logiciel...">
+                <button id="clearSearchBtn" class="clear-search hidden">
+                    <i class="fas fa-times-circle"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Filtres (simples) -->
+        <div class="filters">
+            <div class="filter-group" id="typeFilters">
+                <button data-type="all" class="filter-chip active">Tous</button>
+                <button data-type=".exe" class="filter-chip">.exe</button>
+                <button data-type=".deb" class="filter-chip">.deb</button>
+                <button data-type=".AppImage" class="filter-chip">.AppImage</button>
+            </div>
+        </div>
+
+        <!-- Grille des logiciels -->
+        <main class="software-grid" id="softwareGrid">
+            <!-- Les cartes seront injectées ici -->
+            <div class="loading-state">
+                <i class="fas fa-spinner fa-pulse"></i> Chargement...
+            </div>
+        </main>
+
+        <!-- Pied de page simple -->
+        <footer class="footer">
+            <p>© 2026 Software Hub - Téléchargements sécurisés</p>
+        </footer>
+    </div>
+
+    <!-- Modal simple pour les détails -->
+    <div class="modal" id="modal">
+        <div class="modal-card">
+            <button class="modal-close">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="app/app.js"></script>
+</body>
+</html>

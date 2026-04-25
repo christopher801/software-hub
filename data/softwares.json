@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "LanShare Windows",
+        "version": "3.2.0",
+        "fileType": ".exe",
+        "file": "lan-share-windows.exe",
+        "category": "utilities",
+        "size": "25.4 MB",
+        "date": "2026-04-25",
+        "downloads": 47,
+        "icon": "images/lan-share.png",
+        "description": "Solution complète de partage de fichiers en réseau local. Transfert ultra-rapide, chiffrement AES-256, interface intuitive.",
+        "requirements": "Windows 10/11, 2GB RAM, 50MB espace disque"
+    },
+    {
+        "id": 2,
+        "name": "LanShare Linux",
+        "version": "3.2.0",
+        "fileType": ".deb",
+        "file": "lan-share-linux.deb",
+        "category": "utilities",
+        "size": "25.4 MB",
+        "date": "2026-04-25",
+        "downloads": 52,
+        "icon": "images/lan-share.png",
+        "description": "Solution complète de partage de fichiers en réseau local. Transfert ultra-rapide, chiffrement AES-256, interface intuitive.",
+        "requirements": "Ubuntu 20.04+, 2GB RAM, 50MB espace"
+    }
+]
